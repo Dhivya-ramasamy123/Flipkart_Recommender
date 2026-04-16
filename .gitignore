@@ -1,0 +1,4 @@
+.env
+venv/
+flipkart_product_recommender.egg-info/
+__pycache__/
