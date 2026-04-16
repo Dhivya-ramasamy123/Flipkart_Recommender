@@ -14,7 +14,7 @@ Tech Stack
 
 Backend: Flask
 LLM: Groq (LLaMA models)
-Embeddings: Hugging Face (BGE / E5 models)
+Embeddings: Hugging Face 
 Vector DB: Astra DB
 Framework: LangChain
 Frontend: HTML, CSS, Bootstrap
